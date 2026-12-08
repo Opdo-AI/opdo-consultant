@@ -1,0 +1,8 @@
+{
+  "name": "opdo-consultant-dev",
+  "version": "0.24.6",
+  "description": "Environment dev, https://consultant-mcp-dev-423925355941.us-west2.run.app. The engineer's side of the Opdo consultant platform: the opdo-consultant skill and the consultant connector. Your Claude keeps the Board, pushes every change to Opdo, and talks to the project's Optics consultant.",
+  "author": {
+    "name": "Opdo"
+  }
+}

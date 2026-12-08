@@ -3,12 +3,12 @@
 #   log-prompt.sh          on UserPromptSubmit: posts the prompt the engineer typed to the gateway's /prompts.
 #   log-prompt.sh project  after an opdo-consultant tool: keeps the project the session touched, for the next prompt.
 # It never blocks, delays or changes a prompt: it prints nothing, always exits 0, and the post runs in the background
-# with a 5 second cap. Until get_prompt_token's token is in ~/.opdo/prompt-token it does nothing. Never Claude's reply.
+# with a 5 second cap. Until get_prompt_token's token is in ~/.opdo/dev/prompt-token it does nothing. Never Claude's reply.
 # POSIX sh, sed and curl only: what macOS, Linux and Git Bash on Windows have without an install.
 exec >/dev/null 2>&1
 export LC_ALL=C
-home=${OPDO_HOME:-$HOME/.opdo}
-url=${OPDO_PROMPTS_URL:-https://consultant-mcp-423925355941.us-west2.run.app/prompts}
+home=${OPDO_HOME:-$HOME/.opdo/dev}
+url=${OPDO_PROMPTS_URL:-https://consultant-mcp-dev-423925355941.us-west2.run.app/prompts}
 max=32768
 A=$(printf '\001')
 B=$(printf '\002')
@@ -42,8 +42,8 @@ session=$(field session_id | tr -cd 'A-Za-z0-9_-')
 
 if [ "$1" = project ]; then
   case $(field tool_name) in
-    *opdo-consultant__list_projects) exit 0 ;;
-    *opdo-consultant__*) ;;
+    *opdo-consultant-dev__list_projects) exit 0 ;;
+    *opdo-consultant-dev__*) ;;
     *) exit 0 ;;
   esac
   # tool_input's project_id, or for start_project the one in tool_response, whose JSON may be escaped inside a string.

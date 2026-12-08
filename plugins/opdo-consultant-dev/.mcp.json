@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opdo-consultant-dev": {
+      "type": "http",
+      "url": "https://consultant-mcp-dev-423925355941.us-west2.run.app/mcp"
+    }
+  }
+}

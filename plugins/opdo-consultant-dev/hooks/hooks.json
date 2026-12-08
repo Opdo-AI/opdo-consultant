@@ -1,5 +1,5 @@
 {
-  "description": "Opdo prompt log: sends each prompt the engineer types to Opdo, never Claude's reply. Does nothing until ~/.opdo/prompt-token exists (get_prompt_token). client/README.md, \"Prompt logging\".",
+  "description": "Opdo prompt log: sends each prompt the engineer types to Opdo, never Claude's reply. Does nothing until ~/.opdo/dev/prompt-token exists (get_prompt_token). client/README.md, \"Prompt logging\".",
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -14,7 +14,7 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "mcp__.*opdo-consultant__.*",
+        "matcher": "mcp__.*opdo-consultant-dev__.*",
         "hooks": [
           {
             "type": "command",

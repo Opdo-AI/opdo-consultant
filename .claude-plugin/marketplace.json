@@ -6,8 +6,8 @@
   },
   "plugins": [
     {
-      "name": "opdo-consultant",
-      "source": "./plugins/opdo-consultant",
+      "name": "opdo-consultant-dev",
+      "source": "./plugins/opdo-consultant-dev",
       "description": "The engineer's side of the Opdo consultant platform: the opdo-consultant skill and the consultant connector."
     }
   ]
