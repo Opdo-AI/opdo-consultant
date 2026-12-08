@@ -1,0 +1,14 @@
+{
+  "name": "opdo-consultant",
+  "description": "Opdo's consultant platform plugin for Claude Code, claude.ai and Cowork.",
+  "owner": {
+    "name": "Opdo"
+  },
+  "plugins": [
+    {
+      "name": "opdo-consultant",
+      "source": "./plugins/opdo-consultant",
+      "description": "The engineer's side of the Opdo consultant platform: the opdo-consultant skill and the consultant connector."
+    }
+  ]
+}

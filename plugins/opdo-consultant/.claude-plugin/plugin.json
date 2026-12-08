@@ -1,0 +1,8 @@
+{
+  "name": "opdo-consultant",
+  "version": "0.24.5",
+  "description": "The engineer's side of the Opdo consultant platform: the opdo-consultant skill and the consultant connector. Your Claude keeps the Board, pushes every change to Opdo, and talks to the project's Optics consultant.",
+  "author": {
+    "name": "Opdo"
+  }
+}
