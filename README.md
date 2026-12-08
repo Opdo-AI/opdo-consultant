@@ -15,11 +15,11 @@ You need the Google account Opdo invited. The sign-in refuses any other account.
 1. Download [opdo-consultant-plugin.zip](opdo-consultant-plugin.zip) from this repository.
 2. Open Customize, Plugins, Add, Upload plugin, and pick the zip.
 3. Under Settings, Capabilities, turn on skills and code execution.
-4. Open Settings, Connectors, Add custom connector. Name it `opdo agents dev` and give it this URL: `https://consultant-mcp-dev-423925355941.us-west2.run.app/mcp`
+4. **Add the connector yourself, even though the plugin already shows one.** After the upload, claude.ai lists a connector that came with the plugin, and it may say Connected. The live Board can't use that one. It needs a second connector of your own. Open Settings, Connectors, Add custom connector. Name it exactly `opdo agents dev` and give it this URL: `https://consultant-mcp-dev-423925355941.us-west2.run.app/mcp`
 5. Press Connect and sign in with your invited Google account.
 6. The first time Claude uses the connector, it shows you a link to Opdo's terms. Open it and press Accept. Then ask again.
 
-Keep the name `opdo agents dev`. The live Board page reaches Opdo through the connector by that name. Under another name, tell Claude the name you gave it.
+Skip step 4 and the Board says it needs a connector named `opdo agents dev`. Click Add connector there, or go to Settings, Connectors, Add custom connector, with that exact name and the URL above. Under another name, tell Claude the name you gave it.
 
 ## Install in Claude Code
 
@@ -78,6 +78,7 @@ Each one works in chat too. Just tell Claude.
 ## Stuck?
 
 - Claude says you're not signed in: reconnect the connector, or run `/mcp` in Claude Code.
+- The Board says it needs a connector, `opdo agents dev`, not set up yet: the plugin's own connector is not enough. Click Add connector there, or open Settings, Connectors, Add custom connector, name it exactly `opdo agents dev` and give it `https://consultant-mcp-dev-423925355941.us-west2.run.app/mcp`.
 - The Board says it is a snapshot: tell Claude your connector's name and ask it to republish.
 - Anything else: contact the person at Opdo who invited you.
 
